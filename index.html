@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chronos Grid — Structured Speed for Focused Teams</title>
+    <meta
+      name="description"
+      content="Structured Speed for Focused Teams — a minimalist, keyboard-first workspace platform engineered on a Swiss grid."
+    />
+    <meta property="og:title" content="Chronos Grid — Structured Speed for Focused Teams" />
+    <meta
+      property="og:description"
+      content="Structured Speed for Focused Teams — a minimalist, keyboard-first workspace platform engineered on a Swiss grid."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('chronos-grid-theme');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-[#fafafa] text-[#0f1014] dark:bg-[#0a0a0c] dark:text-[#f4f4f6] antialiased selection:bg-[#f97316]/25 selection:text-[#f97316]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

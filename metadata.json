@@ -1,0 +1,6 @@
+{
+  "name": "Chronos Grid",
+  "description": "Structured Speed for Focused Teams — a minimalist, keyboard-first workspace platform engineered on a Swiss grid.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
